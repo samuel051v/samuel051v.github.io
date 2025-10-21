@@ -1,0 +1,325 @@
+*{
+    box-sizing: border-box;
+}   
+.con_tenedor {  display: grid;
+    grid-template-columns: 3% 1fr 1fr 1fr 1fr 3%;
+    grid-template-rows: auto auto auto auto auto auto auto auto auto;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      ". menu menu menu menu ."
+      ". carrusel carrusel carrusel carrusel ."
+      ". texto texto texto texto ."
+      ". imagenes imagenes imagenes imagenes ."
+      ". video video texti texti ."
+      ". fa fan fanc fancy ."
+      ". texta texta texta texta ."
+      ". formulario formulario mapa mapa ."
+      ". piepag piepag piepag piepag .";
+  }
+  
+  .menu { 
+    grid-area: menu;
+    background-color: burlywood;
+     
+}
+  
+  .carrusel { 
+    grid-area: carrusel;
+ }
+  
+  .texto { 
+    grid-area: texto;
+    text-align: center;
+    font-family: monospace;
+    padding: 3%;
+}
+  
+  .imagenes {  display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr auto;
+    gap: 10px 10px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "im ima imag" 
+      "tim tima timag";
+    grid-area: imagenes;
+    margin: 4%;
+  }
+  
+  .im {
+     grid-area: im;
+     }
+     .im>img{
+  width: 100%;
+  height: 100%;
+   margin: 4% auto;
+}
+  
+  .ima { 
+    grid-area: ima;
+    margin: 4% auto;
+}
+.ima>img{
+  width: 100%;
+  height: 100%;
+}
+  
+  .imag { 
+    grid-area: imag; 
+    margin: 4% auto;
+}
+.imag>img{
+  width: 100%;
+  height: 100%;
+}
+
+ .image { 
+    grid-area: imag; 
+    margin: 4% auto;
+}
+.image>img{
+  width: 100%;
+  height: 100%;
+}
+  
+  .tim { 
+    grid-area: tim;
+    padding: 3%; 
+    background-color: beige;
+    border-radius: 10px;
+    margin: 3%;
+    
+}
+  
+  .tima {
+     grid-area: tima; 
+    padding: 3%;
+    background-color: beige;
+    border-radius: 10px;
+    margin: 3%;
+    }
+  
+  .timag { 
+    grid-area: timag;
+    padding: 3%;
+    background-color: beige;
+    border-radius: 10px;
+    margin: 3%;
+}
+
+.timage { 
+    grid-area: timag;
+    padding: 3%;
+    background-color: beige;
+    border-radius: 10px;
+    margin: 3%;
+}
+  
+  .video { 
+    grid-area: video;
+     
+}
+  iframe{
+    width: 100%;
+    height: 100%;
+  }
+  .texti {
+     grid-area: texti;
+     padding: 10%;
+     }
+     h1, h2 {
+        text-align: center;
+     }
+  
+  .fa {
+     grid-area: fa;
+     margin: 2%;
+     }
+     .fa>a>img{
+      width: 100%;
+      height: 100%;
+      filter: opacity(50%);
+      transition: .5s ease-in-out;
+     }
+     .fa>a>img:hover{
+      filter: opacity(100%);
+     }
+  
+  .fan { 
+    grid-area: fan; 
+    margin: 2%;
+}
+.fan>a>img{
+      width: 100%;
+      height: 100%;
+      filter: opacity(50%);
+      transition: .5s ease-in-out;
+     }
+     .fan>a>img:hover{
+      filter: opacity(100%);
+     }
+  
+  .fanc { 
+    grid-area: fanc;
+    margin: 2%;
+ }
+ .fanc>a>img{
+      width: 100%;
+      height: 100%;
+      filter: opacity(50%);
+      transition: .5s ease-in-out;
+     }
+     .fanc>a>img:hover{
+      filter: opacity(100%);
+     }
+  
+  .fancy { 
+    grid-area: fancy; 
+    margin: 2%;
+}
+.fancy>a>img{
+      width: 100%;
+      height: 100%;
+      filter: opacity(50%);
+      transition: .5s ease-in-out;
+     }
+     .fancy>a>img:hover{
+      filter: opacity(100%);
+     }
+  
+  .texta { 
+    grid-area: texta;
+     padding: 3%; 
+}
+  
+  .formulario { 
+    grid-area: formulario; 
+    background-color: antiquewhite;
+}
+/**Aca empieza el codigo de el contacto**/
+form{
+    width: 90%;
+    padding: 2%;
+    margin: 0% auto;
+    font-family: monospace
+}
+fieldset{
+    border: none;
+    padding: 1% auto;
+}
+label{
+    display: block;
+    margin: 1%;
+}
+input, textarea, select{
+    width: 90%;
+    margin-top: 10px;
+
+}
+.inline{
+    width: unset;
+    margin-right: 1%;
+    vertical-align: middle;
+    display: inline;
+}
+input[type="submit"]{
+    display: block;
+    width: 20%;
+    margin: 1% auto;
+    background-color: rgb(211, 197, 175);
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: bolder;
+    border-radius: 10px;
+}
+  
+  .mapa { 
+    grid-area: mapa; 
+}
+  
+  .piepag {  display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "por por por"
+      "facebook instagram youtube";
+    grid-area: piepag;
+  }
+  
+  .por {
+     grid-area: por; 
+     text-align: center;
+     padding: 2%;
+    }
+  
+  .facebook { 
+    grid-area: facebook; 
+    display: flex;
+    justify-content: end;
+    padding-bottom: 2%;
+}
+.facebook>a:hover{
+    filter: blur(2px);
+}
+  
+  .instagram { 
+    grid-area: instagram; 
+    display: flex;
+    justify-content: center;
+    padding-bottom: 2%;
+}
+.instagram>a:hover{
+    filter: blur(2px);
+}
+  
+  .youtube { 
+    grid-area: youtube; 
+    display: flex;
+    justify-content: start;
+    padding-bottom: 2%;
+}
+.youtube>a:hover{
+    filter: blur(2px);
+}
+@media(max-width:678px){
+  .con_tenedor {  display: grid;
+    grid-template-columns: 3% 1fr 1fr 3%;
+    grid-template-rows: auto auto auto auto auto auto auto auto auto auto auto auto;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      ". menu menu ."
+      ". carrusel carrusel ."
+      ". texto texto ."
+      ". imagenes imagenes ."
+      ". video video ."
+      ". texti texti ."
+      ". fa fan ."
+      ". fanc fancy ."
+      ". texta texta ."
+      ". formulario formulario ." 
+      ". mapa mapa ."
+      ". piepag piepag .";
+  }
+  .imagenes {  display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: 1fr auto 1fr auto 1fr auto;
+    gap: 10px 10px;
+    grid-auto-flow: row;
+    grid-template-areas:
+      "im"  
+      "tim"
+      "ima"
+      "tima"
+      "imag"
+      "timag";
+    grid-area: imagenes;
+    margin: 4%;
+  }
+  .men{
+    margin-bottom: 15%;
+  }
+}
